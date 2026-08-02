@@ -43,9 +43,3 @@ WeatherSphere-Pro/
 └── README.md
 ```
 
-## Author
-
-Preeti Dharmaraj Dhanawade
-
-Diploma in Information Technology
-Full Stack Web Development Intern
